@@ -123,6 +123,9 @@ app.get("/", (req, res) => {
 app.get("/worldcup", (req, res) => {
     res.send(worldcup);
 });
+app.get("/hurray", (req, res) => {
+    res.send("I built my first API");
+});
 
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`);
